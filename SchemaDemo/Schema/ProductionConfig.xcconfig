@@ -1,0 +1,17 @@
+//
+//  ProductionConfig.xcconfig
+//  Seddiqi_Retail
+//
+//  Created by Ibrahim Gedami on 27/02/2024.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+//#include "Pods/Target Support Files/Pods-Seddiqi Retail/Pods-Seddiqi Retail.production.xcconfig"
+serverIP = 128.111.2.40
+isTestCredential = false
+byPassLogin = false
+endpointVersion = v8
+MARKETING_VERSION = 41.0.0
+CURRENT_PROJECT_VERSION = 410
+INFOPLIST_KEY_CFBundleDisplayName = Production

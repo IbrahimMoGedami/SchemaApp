@@ -1,0 +1,18 @@
+//
+//  StagingConfig.xcconfig
+//  Seddiqi_Retail
+//
+//  Created by Ibrahim Gedami on 25/04/2024.
+//  Copyright © 2024 Amr Elghadban (AmrAngry). All rights reserved.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+//#include "Pods/Target Support Files/Pods-Seddiqi Retail/Pods-Seddiqi Retail.staging.xcconfig"
+serverIP = 129.22.3.11
+isTestCredential = true
+byPassLogin = true
+endpointVersion = v9
+MARKETING_VERSION = 42.0.0
+CURRENT_PROJECT_VERSION = 420
+INFOPLIST_KEY_CFBundleDisplayName = Staging
