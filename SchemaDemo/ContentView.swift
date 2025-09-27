@@ -15,8 +15,8 @@ struct ContentView: View {
         VStack(spacing: 20) {
             Text(manager.apiVersion)
             Text(manager.baseIPAddressServer)
-            Text("\(manager.isPassByBranchLoginCredential)")
-            Text("\(manager.isPassByLoginProcess)")
+//            Text("\(manager.isPassByBranchLoginCredential)")
+//            Text("\(manager.isPassByLoginProcess)")
         }
         .padding()
         .onAppear {

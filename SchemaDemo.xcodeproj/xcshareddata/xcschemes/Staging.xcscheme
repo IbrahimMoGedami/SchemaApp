@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1640"
+   LastUpgradeVersion = "2600"
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -35,7 +35,7 @@
             parallelizable = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "05F8EB332E31C01100230B4D"
+               BlueprintIdentifier = "2AF07E002E8638B000386B79"
                BuildableName = "SchemaDemoTests.xctest"
                BlueprintName = "SchemaDemoTests"
                ReferencedContainer = "container:SchemaDemo.xcodeproj">

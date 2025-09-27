@@ -1,0 +1,7 @@
+
+app_identifier("SchemaApp.Production") # The bundle identifier of your app
+apple_id("hemagedamy@gmail.com") # Your Apple email address
+
+# For App Store Connect:
+#itc_team_id("123456789") # App Store Connect Team ID
+team_id("RZZ472J6K5") # Developer Portal Team ID

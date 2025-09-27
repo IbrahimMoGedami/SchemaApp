@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'SchemaDemoTests' in project 'SchemaDemo'
+➜ Explicit dependency on target 'SchemaDemo' in project 'SchemaDemo'
+Target 'SchemaDemo' in project 'SchemaDemo' (no dependencies)

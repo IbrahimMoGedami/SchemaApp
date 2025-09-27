@@ -1,0 +1,33 @@
+name: iOS CI
+
+on:
+  push:
+    branches: [ main, development ]
+  pull_request:
+    branches: [ main, development ]
+
+jobs:
+  test:
+    name: Run Unit Tests
+    runs-on: macos-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Select Xcode version
+      run: sudo xcode-select -switch /Applications/Xcode_16.app
+
+    - name: Set up Ruby
+      uses: ruby/setup-ruby@v1
+      with:
+        ruby-version: 3.1.2
+        bundler-cache: true
+
+    - name: Install Fastlane
+      run: |
+        gem install fastlane
+        bundle install
+
+    - name: Run Unit Tests
+      run: bundle exec fastlane test

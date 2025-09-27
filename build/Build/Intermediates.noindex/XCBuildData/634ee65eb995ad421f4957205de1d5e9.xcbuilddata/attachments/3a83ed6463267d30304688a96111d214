@@ -1,0 +1,59 @@
+{
+  "" : {
+    "diagnostics" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemo-primary.dia",
+    "emit-module-dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemo-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemo-primary-emit-module.dia",
+    "pch" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemo-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemo-primary.swiftdeps"
+  },
+  "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/SchemaDemo/Constants.swift" : {
+    "const-values" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/Constants.swiftconstvalues",
+    "dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/Constants.d",
+    "diagnostics" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/Constants.dia",
+    "index-unit-output-path" : "/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/Constants.o",
+    "llvm-bc" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/Constants.bc",
+    "object" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/Constants.o",
+    "swift-dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/Constants.swiftdeps",
+    "swiftmodule" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/Constants~partial.swiftmodule"
+  },
+  "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/SchemaDemo/ContentView.swift" : {
+    "const-values" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/ContentView.d",
+    "diagnostics" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/ContentView.dia",
+    "index-unit-output-path" : "/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/ContentView.o",
+    "llvm-bc" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/ContentView.bc",
+    "object" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/ContentView.o",
+    "swift-dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/ContentView~partial.swiftmodule"
+  },
+  "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/SchemaDemo/Schema/SchemaManager.swift" : {
+    "const-values" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaManager.swiftconstvalues",
+    "dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaManager.d",
+    "diagnostics" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaManager.dia",
+    "index-unit-output-path" : "/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaManager.o",
+    "llvm-bc" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaManager.bc",
+    "object" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaManager.o",
+    "swift-dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaManager.swiftdeps",
+    "swiftmodule" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaManager~partial.swiftmodule"
+  },
+  "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/SchemaDemo/SchemaDemoApp.swift" : {
+    "const-values" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemoApp.swiftconstvalues",
+    "dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemoApp.d",
+    "diagnostics" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemoApp.dia",
+    "index-unit-output-path" : "/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemoApp.o",
+    "llvm-bc" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemoApp.bc",
+    "object" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemoApp.o",
+    "swift-dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemoApp.swiftdeps",
+    "swiftmodule" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/SchemaDemoApp~partial.swiftmodule"
+  },
+  "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/ibrahimmogedami/Documents/GitHub/SchemaApp/build/Build/Intermediates.noindex/SchemaDemo.build/Production-iphonesimulator/SchemaDemo.build/Objects-normal/x86_64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

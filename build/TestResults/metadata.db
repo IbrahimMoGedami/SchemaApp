@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FormatVersion</key>
+	<integer>1</integer>
+	<key>Store</key>
+	<dict>
+		<key>SchemaDemoTests</key>
+		<dict>
+			<key>InfoPlistKeysTests</key>
+			<dict>
+				<key>testAllKeysHaveRawValues</key>
+				<dict>
+					<key>mrnet</key>
+					<real>0.0022031068801879883</real>
+				</dict>
+				<key>testKeyRawValuesAreCorrect</key>
+				<dict>
+					<key>mrnet</key>
+					<real>0.0019390583038330078</real>
+				</dict>
+			</dict>
+			<key>SchemaManagerTests</key>
+			<dict>
+				<key>testConfigWithInvalidKeyReturnsNil</key>
+				<dict>
+					<key>mrnet</key>
+					<real>0.0036170482635498047</real>
+				</dict>
+				<key>testConfigWithValidKeyReturnsValue</key>
+				<dict>
+					<key>mrnet</key>
+					<real>0.8319549560546875</real>
+				</dict>
+				<key>testDictionaryReturnsNonEmptyDictionary</key>
+				<dict>
+					<key>mrnet</key>
+					<real>0.002079010009765625</real>
+				</dict>
+			</dict>
+		</dict>
+	</dict>
+</dict>
+</plist>

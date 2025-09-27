@@ -11,10 +11,23 @@
 		05F8EB562E31C02B00230B4D /* SchemaDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F8EB532E31C02B00230B4D /* SchemaDemoApp.swift */; };
 		05F8EB572E31C02B00230B4D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 05F8EB512E31C02B00230B4D /* Assets.xcassets */; };
 		05F8EB5F2E31C06900230B4D /* SchemaManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F8EB5E2E31C06900230B4D /* SchemaManager.swift */; };
-		05F8EB622E31C0A000230B4D /* StagingConfig.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 05F8EB612E31C0A000230B4D /* StagingConfig.xcconfig */; };
-		05F8EB632E31C0A000230B4D /* ProductionConfig.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 05F8EB602E31C0A000230B4D /* ProductionConfig.xcconfig */; };
 		05F8EB6B2E31C4D700230B4D /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F8EB6A2E31C4D700230B4D /* Constants.swift */; };
+		2AF07DF52E86359500386B79 /* .github:workflows:ci.yml in Resources */ = {isa = PBXBuildFile; fileRef = 2AF07DF42E86359500386B79 /* .github:workflows:ci.yml */; };
+		2AF07DF72E86364300386B79 /* Gemfile in Resources */ = {isa = PBXBuildFile; fileRef = 2AF07DF62E86364300386B79 /* Gemfile */; };
+		2AF07DFB2E86364B00386B79 /* Appfile in Resources */ = {isa = PBXBuildFile; fileRef = 2AF07DF82E86364B00386B79 /* Appfile */; };
+		2AF07DFC2E86364B00386B79 /* Fastfile in Resources */ = {isa = PBXBuildFile; fileRef = 2AF07DF92E86364B00386B79 /* Fastfile */; };
+		2AF07E0C2E8639F000386B79 /* SchemaDemoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AF07E0A2E8639F000386B79 /* SchemaDemoTests.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2AF07E052E8638B000386B79 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05F8EB1F2E31C01000230B4D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 05F8EB262E31C01000230B4D;
+			remoteInfo = SchemaDemo;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		05F8EB272E31C01000230B4D /* SchemaDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SchemaDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -26,10 +39,24 @@
 		05F8EB612E31C0A000230B4D /* StagingConfig.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = StagingConfig.xcconfig; sourceTree = "<group>"; };
 		05F8EB6A2E31C4D700230B4D /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		05F8EB6C2E31C6C500230B4D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2ACFB89F2E87D6080091F7B0 /* fastlane_success.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fastlane_success.png; sourceTree = "<group>"; };
+		2AF07DF42E86359500386B79 /* .github:workflows:ci.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = ".github:workflows:ci.yml"; sourceTree = "<group>"; };
+		2AF07DF62E86364300386B79 /* Gemfile */ = {isa = PBXFileReference; lastKnownFileType = text; path = Gemfile; sourceTree = "<group>"; };
+		2AF07DF82E86364B00386B79 /* Appfile */ = {isa = PBXFileReference; lastKnownFileType = text; path = Appfile; sourceTree = "<group>"; };
+		2AF07DF92E86364B00386B79 /* Fastfile */ = {isa = PBXFileReference; lastKnownFileType = text; path = Fastfile; sourceTree = "<group>"; };
+		2AF07E012E8638B000386B79 /* SchemaDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SchemaDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2AF07E0A2E8639F000386B79 /* SchemaDemoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchemaDemoTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		05F8EB242E31C01000230B4D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2AF07DFE2E8638B000386B79 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -42,7 +69,12 @@
 		05F8EB1E2E31C01000230B4D = {
 			isa = PBXGroup;
 			children = (
+				2ACFB89E2E87D5DF0091F7B0 /* Images */,
+				2AF07DF42E86359500386B79 /* .github:workflows:ci.yml */,
+				2AF07DF62E86364300386B79 /* Gemfile */,
+				2AF07DFA2E86364B00386B79 /* fastlane */,
 				05F8EB542E31C02B00230B4D /* SchemaDemo */,
+				2AF07E0B2E8639F000386B79 /* SchemaDemoTests */,
 				05F8EB282E31C01000230B4D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -51,6 +83,7 @@
 			isa = PBXGroup;
 			children = (
 				05F8EB272E31C01000230B4D /* SchemaDemo.app */,
+				2AF07E012E8638B000386B79 /* SchemaDemoTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -78,6 +111,31 @@
 			path = Schema;
 			sourceTree = "<group>";
 		};
+		2ACFB89E2E87D5DF0091F7B0 /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				2ACFB89F2E87D6080091F7B0 /* fastlane_success.png */,
+			);
+			path = Images;
+			sourceTree = "<group>";
+		};
+		2AF07DFA2E86364B00386B79 /* fastlane */ = {
+			isa = PBXGroup;
+			children = (
+				2AF07DF82E86364B00386B79 /* Appfile */,
+				2AF07DF92E86364B00386B79 /* Fastfile */,
+			);
+			path = fastlane;
+			sourceTree = "<group>";
+		};
+		2AF07E0B2E8639F000386B79 /* SchemaDemoTests */ = {
+			isa = PBXGroup;
+			children = (
+				2AF07E0A2E8639F000386B79 /* SchemaDemoTests.swift */,
+			);
+			path = SchemaDemoTests;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -94,11 +152,27 @@
 			dependencies = (
 			);
 			name = SchemaDemo;
-			packageProductDependencies = (
-			);
 			productName = SchemaDemo;
 			productReference = 05F8EB272E31C01000230B4D /* SchemaDemo.app */;
 			productType = "com.apple.product-type.application";
+		};
+		2AF07E002E8638B000386B79 /* SchemaDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2AF07E072E8638B000386B79 /* Build configuration list for PBXNativeTarget "SchemaDemoTests" */;
+			buildPhases = (
+				2AF07DFD2E8638B000386B79 /* Sources */,
+				2AF07DFE2E8638B000386B79 /* Frameworks */,
+				2AF07DFF2E8638B000386B79 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2AF07E062E8638B000386B79 /* PBXTargetDependency */,
+			);
+			name = SchemaDemoTests;
+			productName = SchemaDemoTests;
+			productReference = 2AF07E012E8638B000386B79 /* SchemaDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -107,11 +181,15 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1640;
-				LastUpgradeCheck = 1640;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					05F8EB262E31C01000230B4D = {
 						CreatedOnToolsVersion = 16.4;
+					};
+					2AF07E002E8638B000386B79 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 05F8EB262E31C01000230B4D;
 					};
 				};
 			};
@@ -130,6 +208,7 @@
 			projectRoot = "";
 			targets = (
 				05F8EB262E31C01000230B4D /* SchemaDemo */,
+				2AF07E002E8638B000386B79 /* SchemaDemoTests */,
 			);
 		};
 /* End PBXProject section */
@@ -139,9 +218,18 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2AF07DF72E86364300386B79 /* Gemfile in Resources */,
 				05F8EB572E31C02B00230B4D /* Assets.xcassets in Resources */,
-				05F8EB622E31C0A000230B4D /* StagingConfig.xcconfig in Resources */,
-				05F8EB632E31C0A000230B4D /* ProductionConfig.xcconfig in Resources */,
+				2AF07DFB2E86364B00386B79 /* Appfile in Resources */,
+				2AF07DFC2E86364B00386B79 /* Fastfile in Resources */,
+				2AF07DF52E86359500386B79 /* .github:workflows:ci.yml in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2AF07DFF2E8638B000386B79 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -159,7 +247,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		2AF07DFD2E8638B000386B79 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2AF07E0C2E8639F000386B79 /* SchemaDemoTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2AF07E062E8638B000386B79 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 05F8EB262E31C01000230B4D /* SchemaDemo */;
+			targetProxy = 2AF07E052E8638B000386B79 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		05F8EB662E31C16200230B4D /* Production */ = {
@@ -221,6 +325,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = PRODUCTION;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -233,7 +338,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon_Production;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 4NR77LPFLG;
+				DEVELOPMENT_TEAM = RZZ472J6K5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SchemaDemo/Info.plist;
@@ -243,6 +348,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -316,6 +422,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = STAGING;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -328,7 +435,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon_Staging;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 4NR77LPFLG;
+				DEVELOPMENT_TEAM = RZZ472J6K5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SchemaDemo/Info.plist;
@@ -338,6 +445,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -348,6 +456,155 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Staging;
+		};
+		2AF07E082E8638B000386B79 /* Production */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = RZZ472J6K5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = Ibrahim.Gedami.com.SchemaDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SchemaDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SchemaDemo";
+			};
+			name = Production;
+		};
+		2AF07E092E8638B000386B79 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = RZZ472J6K5;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = Ibrahim.Gedami.com.SchemaDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SchemaDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SchemaDemo";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Staging;
 		};
@@ -368,6 +625,15 @@
 			buildConfigurations = (
 				05F8EB672E31C16200230B4D /* Production */,
 				05F8EB692E31C18E00230B4D /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Staging;
+		};
+		2AF07E072E8638B000386B79 /* Build configuration list for PBXNativeTarget "SchemaDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AF07E082E8638B000386B79 /* Production */,
+				2AF07E092E8638B000386B79 /* Staging */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Staging;

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>11</integer>
+	<key>logs</key>
+	<dict>
+		<key>3FCAC8AE-03DA-4542-B473-40EFD9EC0A20</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>3FCAC8AE-03DA-4542-B473-40EFD9EC0A20.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>W</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>1</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>SchemaDemo project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>Production</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Testing project SchemaDemo with scheme Production</string>
+			<key>timeStartedRecording</key>
+			<real>780649504.926579</real>
+			<key>timeStoppedRecording</key>
+			<real>780649512.368608</real>
+			<key>title</key>
+			<string>Testing project SchemaDemo with scheme Production</string>
+			<key>uniqueIdentifier</key>
+			<string>3FCAC8AE-03DA-4542-B473-40EFD9EC0A20</string>
+		</dict>
+		<key>4E3E4F2F-C82A-4EDD-BB62-CE4E299AFD8B</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>4E3E4F2F-C82A-4EDD-BB62-CE4E299AFD8B.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>W</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>1</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>SchemaDemo project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>Production</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Testing project SchemaDemo with scheme Production</string>
+			<key>timeStartedRecording</key>
+			<real>780648710.42385495</real>
+			<key>timeStoppedRecording</key>
+			<real>780648715.46687198</real>
+			<key>title</key>
+			<string>Testing project SchemaDemo with scheme Production</string>
+			<key>uniqueIdentifier</key>
+			<string>4E3E4F2F-C82A-4EDD-BB62-CE4E299AFD8B</string>
+		</dict>
+		<key>56FA5F46-B247-40AD-9983-518091A248FA</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>56FA5F46-B247-40AD-9983-518091A248FA.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>SchemaDemo project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>Production</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project SchemaDemo with scheme Production</string>
+			<key>timeStartedRecording</key>
+			<real>780649493.90947402</real>
+			<key>timeStoppedRecording</key>
+			<real>780649504.89208901</real>
+			<key>title</key>
+			<string>Building project SchemaDemo with scheme Production</string>
+			<key>uniqueIdentifier</key>
+			<string>56FA5F46-B247-40AD-9983-518091A248FA</string>
+		</dict>
+		<key>D435659B-F2AD-4853-9782-0720A0D289BD</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>D435659B-F2AD-4853-9782-0720A0D289BD.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>SchemaDemo project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>Production</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Cleaning project SchemaDemo with scheme Production</string>
+			<key>timeStartedRecording</key>
+			<real>780649493.36826599</real>
+			<key>timeStoppedRecording</key>
+			<real>780649493.89279604</real>
+			<key>title</key>
+			<string>Cleaning project SchemaDemo with scheme Production</string>
+			<key>uniqueIdentifier</key>
+			<string>D435659B-F2AD-4853-9782-0720A0D289BD</string>
+		</dict>
+	</dict>
+</dict>
+</plist>
