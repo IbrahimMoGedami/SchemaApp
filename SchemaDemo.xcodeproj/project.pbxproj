@@ -12,6 +12,7 @@
 		05F8EB572E31C02B00230B4D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 05F8EB512E31C02B00230B4D /* Assets.xcassets */; };
 		05F8EB5F2E31C06900230B4D /* SchemaManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F8EB5E2E31C06900230B4D /* SchemaManager.swift */; };
 		05F8EB6B2E31C4D700230B4D /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F8EB6A2E31C4D700230B4D /* Constants.swift */; };
+		2A04377C2E87EF7F00FF94C1 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 2A04377B2E87EF7F00FF94C1 /* README.md */; };
 		2AF07DF52E86359500386B79 /* .github:workflows:ci.yml in Resources */ = {isa = PBXBuildFile; fileRef = 2AF07DF42E86359500386B79 /* .github:workflows:ci.yml */; };
 		2AF07DF72E86364300386B79 /* Gemfile in Resources */ = {isa = PBXBuildFile; fileRef = 2AF07DF62E86364300386B79 /* Gemfile */; };
 		2AF07DFB2E86364B00386B79 /* Appfile in Resources */ = {isa = PBXBuildFile; fileRef = 2AF07DF82E86364B00386B79 /* Appfile */; };
@@ -39,6 +40,7 @@
 		05F8EB612E31C0A000230B4D /* StagingConfig.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = StagingConfig.xcconfig; sourceTree = "<group>"; };
 		05F8EB6A2E31C4D700230B4D /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		05F8EB6C2E31C6C500230B4D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2A04377B2E87EF7F00FF94C1 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		2ACFB89F2E87D6080091F7B0 /* fastlane_success.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fastlane_success.png; sourceTree = "<group>"; };
 		2AF07DF42E86359500386B79 /* .github:workflows:ci.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = ".github:workflows:ci.yml"; sourceTree = "<group>"; };
 		2AF07DF62E86364300386B79 /* Gemfile */ = {isa = PBXFileReference; lastKnownFileType = text; path = Gemfile; sourceTree = "<group>"; };
@@ -69,6 +71,7 @@
 		05F8EB1E2E31C01000230B4D = {
 			isa = PBXGroup;
 			children = (
+				2A04377B2E87EF7F00FF94C1 /* README.md */,
 				2ACFB89E2E87D5DF0091F7B0 /* Images */,
 				2AF07DF42E86359500386B79 /* .github:workflows:ci.yml */,
 				2AF07DF62E86364300386B79 /* Gemfile */,
@@ -218,6 +221,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2A04377C2E87EF7F00FF94C1 /* README.md in Resources */,
 				2AF07DF72E86364300386B79 /* Gemfile in Resources */,
 				05F8EB572E31C02B00230B4D /* Assets.xcassets in Resources */,
 				2AF07DFB2E86364B00386B79 /* Appfile in Resources */,
